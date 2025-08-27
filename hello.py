@@ -5,3 +5,4 @@ def sum():
     return print(f"Result: {result}")
 
 sum()
+print("Thank you!")
