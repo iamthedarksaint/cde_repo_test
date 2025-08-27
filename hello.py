@@ -6,3 +6,4 @@ def sum():
 
 sum()
 print("Thank you!")
+print("Thannk you!")
